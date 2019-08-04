@@ -1,0 +1,1 @@
+Bitcoin doesn't need a homepage.
